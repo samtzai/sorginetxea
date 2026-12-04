@@ -1,0 +1,83 @@
+%% Generado por tools/caserio.py — no editar a mano
+\newcommand{\sorginplano}[2][1]{% #1 = escala, #2 = 1 guardián / 0 jugadores
+\begin{tikzpicture}[x=#1 mm,y=#1 mm,font=\liningfont\fontsize{5.6}{6.2}\selectfont,lab/.style={fill=Papel,fill opacity=.9,text opacity=1,inner sep=.6pt,rounded corners=.5pt}]
+\fill[Papel] (15,150) -- (165,150) -- (140,177) -- (40,177) -- cycle; \draw[Tinta,line width=.6pt] (15,150) -- (165,150) -- (140,177) -- (40,177) -- cycle;
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (15,120) rectangle (62,145);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (62,120) rectangle (112,145);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (112,120) rectangle (165,145);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (15,96) rectangle (55,120);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (55,96) rectangle (80,120);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (80,96) rectangle (120,120);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (120,96) rectangle (165,120);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (15,46) rectangle (65,91);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (65,46) rectangle (118,91);
+\filldraw[fill=Papel,draw=Tinta,line width=.45pt] (118,46) rectangle (165,91);
+\filldraw[fill=NieblaClaro,draw=Tinta,line width=.45pt] (62,0) rectangle (122,20);
+\filldraw[fill=PapelOsc,draw=Tinta,line width=.45pt] (40,25) rectangle (140,41);
+\draw[Sepia,line width=.4pt] (51,25) -- (51,34) arc(180:0:9) -- (69,25);
+\draw[Sepia,line width=.4pt] (81,25) -- (81,34) arc(180:0:9) -- (99,25);
+\draw[Sepia,line width=.4pt] (111,25) -- (111,34) arc(180:0:9) -- (129,25);
+\draw[Sepia,dashed,line width=.35pt] (100,96) -- (100,91);
+\draw[Sepia,dashed,line width=.35pt] (112,46) -- (112,20);
+\draw[Sepia,dashed,line width=.35pt] (128,145) -- (128,150);
+\ifnum#2=1
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (118,167) -- (30,140);
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (118,167) -- (92,72);
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (30,140) -- (44,64);
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (44,64) -- (92,72);
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (92,72) -- (152,84);
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (92,72) -- (80,36);
+\draw[Borgona,line width=.7pt,dash pattern=on 2.2pt off 1.2pt,opacity=.85] (80,36) -- (100,10);
+\fi
+\node[lab,align=center,anchor=south,text=Tinta] at (38.5,121.2) {Dormitorio de Maddalen\\(velatorio)};
+\node[lab,align=center,anchor=south,text=Tinta] at (87.0,121.2) {Despacho\\de Maddalen};
+\node[lab,align=center,anchor=south,text=Tinta] at (138.5,121.2) {Pajar\\(heno y helecho)};
+\node[lab,align=center,anchor=south,text=Tinta] at (35.0,97.2) {Dormitorio\\de invitados};
+\node[lab,align=center,anchor=south,text=Tinta] at (67.5,97.2) {Dorm. de\\Carmen};
+\node[lab,align=center,anchor=south,text=Tinta] at (100.0,97.2) {Escalera\\al desván};
+\node[lab,align=center,anchor=south,text=Tinta] at (142.5,97.2) {Hueco del heno\\(baja a la cuadra)};
+\node[lab,align=center,anchor=south,text=Tinta] at (40.0,47.2) {Comedor};
+\node[lab,align=center,anchor=south,text=Tinta] at (104,47.2) {Cocina (sukaldea)};
+\node[lab,align=center,anchor=south,text=Tinta] at (141.5,47.2) {Cuadra (ukuilua)};
+\node[lab,align=center,anchor=south,text=Tinta,fill=NieblaClaro] at (84,1.2) {Sótano · manantial (iturria)};
+\node[lab,fill=PapelOsc,text=Tinta,anchor=south] at (118,26) {Zaguán y portal (atari)};
+\node[lab,text=Tinta] at (62,157) {Desván (ganbara)};
+\node[anchor=south west,text=Sepia,font=\displaymedium\fontsize{5.4}{6}\selectfont] at (-6,178) {Desván · ganbara};
+\node[anchor=south west,text=Sepia,font=\displaymedium\fontsize{5.4}{6}\selectfont] at (-6,145.5) {Planta alta};
+\node[anchor=south west,text=Sepia,font=\displaymedium\fontsize{5.4}{6}\selectfont] at (-6,91.5) {Planta baja};
+\node[anchor=south west,text=Sepia,font=\displaymedium\fontsize{5.4}{6}\selectfont] at (-6,41.5) {Zaguán · atari};
+\node[anchor=south west,text=Sepia,font=\displaymedium\fontsize{5.4}{6}\selectfont] at (-6,20.5) {Sótano};
+\node[lab,text=Sepia,font=\itshape\fontsize{5}{6}\selectfont] at (44,70) {poste maestro};
+\node[lab,text=Sepia,font=\itshape\fontsize{5}{6}\selectfont] at (96,64) {fuego bajo};
+\node[lab,text=Sepia,font=\itshape\fontsize{5}{6}\selectfont] at (110,58) {trampilla ↓};
+\node[lab,text=Sepia,font=\itshape\fontsize{5}{6}\selectfont] at (22,86) {reloj};
+\node[lab,text=Sepia,font=\itshape\fontsize{5}{6}\selectfont] at (150,76) {pesebre};
+\node[lab,text=Sepia,font=\itshape\fontsize{5}{6}\selectfont] at (90,27) {puerta};
+\node[text=Sepia,font=\itshape\fontsize{5}{6}\selectfont,anchor=west] at (141,30) {→ funicular (10 min)};
+\node[text=Sepia,font=\itshape\fontsize{5}{6}\selectfont,anchor=east] at (176,8) {N ↑ monte · SE ↓ Bilbao};
+\ifnum#2=1
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (80,36) {1};
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (92,72) {2};
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (152,84) {3};
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (100,10) {4};
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (30,140) {5};
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (44,64) {6};
+\node[circle,fill=Tinta,draw=Borgona,line width=.7pt,text=white,inner sep=0pt,minimum size=3.8mm,font=\bfseries\liningfont\fontsize{6}{6}\selectfont] at (118,167) {7};
+\fi
+\end{tikzpicture}}
+\newcommand{\sorginsigno}[1][1]{\begin{tikzpicture}[x=#1 mm,y=#1 mm]
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (118,167) -- (30,140);
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (118,167) -- (92,72);
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (30,140) -- (44,64);
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (44,64) -- (92,72);
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (92,72) -- (152,84);
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (92,72) -- (80,36);
+\draw[Borgona!80!Tinta,line width=1.1pt,line cap=round,decorate,decoration={random steps,segment length=3pt,amplitude=.35pt}] (80,36) -- (100,10);
+\fill[Borgona!70!Tinta] (80,36) circle (2.4);
+\fill[Borgona!70!Tinta] (92,72) circle (2.4);
+\fill[Borgona!70!Tinta] (152,84) circle (2.4);
+\fill[Borgona!70!Tinta] (100,10) circle (2.4);
+\fill[Borgona!70!Tinta] (30,140) circle (2.4);
+\fill[Borgona!70!Tinta] (44,64) circle (2.4);
+\fill[Borgona!70!Tinta] (118,167) circle (2.4);
+\end{tikzpicture}}

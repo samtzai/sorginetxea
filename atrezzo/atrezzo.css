@@ -1,0 +1,49 @@
+/* Atrezzo imprimible · Sorgin-etxea · Bilbao 1920 */
+@font-face{font-family:"Crimson Text";src:url(../fonts/CrimsonText-Regular.ttf)}
+@font-face{font-family:"Crimson Text";font-style:italic;src:url(../fonts/CrimsonText-Italic.ttf)}
+@font-face{font-family:"Crimson Text";font-weight:bold;src:url(../fonts/CrimsonText-SemiBold.ttf)}
+@font-face{font-family:"Crimson Text";font-weight:bold;font-style:italic;src:url(../fonts/CrimsonText-SemiBoldItalic.ttf)}
+@font-face{font-family:"Cormorant SC";src:url(../fonts/CormorantSC-SemiBold.ttf)}
+@font-face{font-family:"Cormorant SC";font-weight:bold;src:url(../fonts/CormorantSC-Bold.ttf)}
+@font-face{font-family:"IM Fell SC";src:url(../fonts/IMFellEnglishSC-Regular.ttf)}
+@font-face{font-family:"IM Fell";src:url(../fonts/IMFellFrenchCanon-Regular.ttf)}
+@font-face{font-family:"IM Fell";font-style:italic;src:url(../fonts/IMFellFrenchCanon-Italic.ttf)}
+@font-face{font-family:"Old Standard";src:url(../fonts/OldStandardTT-Regular.ttf)}
+@font-face{font-family:"Old Standard";font-style:italic;src:url(../fonts/OldStandardTT-Italic.ttf)}
+@font-face{font-family:"Old Standard";font-weight:bold;src:url(../fonts/OldStandardTT-Bold.ttf)}
+@font-face{font-family:"Special Elite";src:url(fonts/SpecialElite-Regular.ttf)}
+@font-face{font-family:"Bad Script";src:url(fonts/BadScript-Regular.ttf)}
+@font-face{font-family:"Homemade Apple";src:url(fonts/HomemadeApple-Regular.ttf)}
+@font-face{font-family:"Shadows Two";src:url(fonts/ShadowsIntoLightTwo-Regular.ttf)}
+@font-face{font-family:"Pinyon";src:url(fonts/PinyonScript-Regular.ttf)}
+@font-face{font-family:"Great Vibes";src:url(fonts/GreatVibes-Regular.ttf)}
+@font-face{font-family:"Petit Formal";src:url(fonts/PetitFormalScript-Regular.ttf)}
+@font-face{font-family:"Fraktur";src:url(fonts/UnifrakturMaguntia-Regular.ttf)}
+@font-face{font-family:"DejaVu";src:url(../fonts/DejaVuSans.ttf)}
+
+:root{--tinta:#2b2420;--borgona:#6b1e26;--pizarra:#38444c;--niebla:#4f6b66;--ambar:#a8712a;--sepia:#7a6248;
+  --papel:#f5eedf;--ferro:#3b2d22;--lapiz:#4a4a4a;--violeta:#4d3f78;--boli:#22305a}
+@page{size:A4;margin:0}
+@page land{size:A4 landscape;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Crimson Text",serif;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;page-break-after:always;background:#fff}
+.page.land{page:land;width:297mm;height:210mm}
+.page:last-child{break-after:auto}
+.dirnote{position:absolute;left:9mm;right:9mm;bottom:3.4mm;font:7.2pt "Crimson Text";color:#8a8079;display:flex;justify-content:space-between;gap:4mm;letter-spacing:.02em}
+.dirnote b{color:var(--borgona)}
+.cut{position:absolute;outline:.25mm dashed #8d8d8d;outline-offset:1.6mm}
+.cut::before{content:"✂";font-family:"DejaVu";position:absolute;top:-4.7mm;right:3mm;font-size:9pt;color:#777;background:#fff;padding:0 .6mm;line-height:1;z-index:5}
+.cut.noscis::before{display:none}
+.abs{position:absolute}
+.bg{position:absolute;inset:0;background-size:cover}
+.sc{font-family:"Cormorant SC",serif;letter-spacing:.06em}
+.fell{font-family:"IM Fell",serif}
+.old{font-family:"Old Standard",serif}
+.type{font-family:"Special Elite",monospace}
+.hand{font-family:"Bad Script",cursive}
+.doc{font-family:"Homemade Apple",cursive}
+.pencil{font-family:"Shadows Two",cursive;color:var(--lapiz)}
+.firma{font-family:"Pinyon",cursive}
+.center{text-align:center}

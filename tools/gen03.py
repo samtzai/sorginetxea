@@ -168,5 +168,6 @@ for p in PJ:
     for x in n["secreto"]: s.append(f"- {x}")
     s.append("\n</div>\n")
     cut.append("\n".join(s))
-open("../03-personajes-pregenerados.md","w").write("\n".join(out)+"\n".join(cut))
-print("ok")
+if __name__ == "__main__":  # importable desde md2tex.py sin reescribir el Markdown
+    open(__import__("pathlib").Path(__file__).resolve().parent.parent / "03-personajes-pregenerados.md", "w", encoding="utf-8").write("\n".join(out)+"\n".join(cut))
+    print("ok")

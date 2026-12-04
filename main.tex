@@ -1,0 +1,28 @@
+% Sorgin-etxea: la herencia de Artxanda — edición completa del Guardián (A5)
+% Compilar: make main   (XeLaTeX, 3 pasadas)
+\documentclass[10pt,twoside,openany]{book}
+\usepackage{sorgin}
+\graphicspath{{./images/pdf/}{./images/}}
+\hypersetup{pdftitle={Sorgin-etxea: la herencia de Artxanda — Edición del Guardián},pdfauthor={Artzai Picon Ruiz},
+  pdfsubject={Aventura para La Llamada de Cthulhu 7.ª ed. · Bilbao 1920}}
+\begin{document}
+\frontmatter
+\portada
+\input{chapters/00_creditos}
+\tableofcontents
+\mainmatter
+\parte{Parte I}{Guía del Guardián}{«Lo, lo, lo, haurtxo ederra, lo, lo, lo, laino artean…»\\[1mm]\upshape\footnotesize Duerme, duerme, mi niño hermoso; duerme, duerme, entre la niebla.}
+\input{chapters/01_guia}
+\parte{Parte II}{Ayudas de juego}{Cinco documentos de época para leer en voz alta o entregar en mano.\\ Versión imprimible a tamaño real en \texttt{atrezzo.pdf}.}
+\input{chapters/02_ayudas}
+\input{chapters/05_atrezzo}
+\parte{Parte III}{Personajes pregenerados}{Cinco personas suben en el último funicular.\\ Todas tienen un motivo para callar.}
+\input{chapters/03_pregenerados}
+\input{chapters/04_secretos}
+\rellenar
+\contraportada{%
+  {\fellfont\Large\textcolor{Papel!80!Ambar}{La noche más larga del año}}\par\vspace{2mm}
+  Bilbao, 21 de diciembre de 1920. Cinco personas suben en el último funicular de Artxanda para oír leer el testamento de Maddalen Goikoetxea, la vieja señora del caserío. Una cláusula imposible, una galerna que deja el monte a oscuras y una casa de piedra que no puede quedarse sin fuego hasta el alba.\par\vspace{1.5mm}
+  Trescientos años después de un pacto sellado en siete piedras negras, alguien tendrá que volver a cantar la nana. Y la niebla ya sabe vuestros nombres.\par\vspace{2.5mm}
+  {\displaymedium\scriptsize AVENTURA AUTOCONCLUSIVA · 3–5 INVESTIGADORES PREGENERADOS · 1 SESIÓN LARGA O 2 CORTAS}}
+\end{document}

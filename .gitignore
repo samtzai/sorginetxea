@@ -1,3 +1,17 @@
+# Auxiliares de XeLaTeX y Python
 __pycache__/
 *.pyc
+*.aux
+*.log
+*.out
+*.toc
+*.xdv
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.build*.log
+
+# HTML intermedio del atrezzo (se regenera con make atrezzo)
+atrezzo/atrezzo.html
+atrezzo_prueba.pdf
 tools/preview.html
